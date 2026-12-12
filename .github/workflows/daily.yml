@@ -1,8 +1,11 @@
 name: leetcode-daily
 on:
   schedule:
-    - cron: '30 1 * * *'   # 7:00 AM IST, after LeetCode's 5:30 AM IST reset
+    - cron: '30 1 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - 'solutions/**'
 permissions:
   contents: write
 jobs:
