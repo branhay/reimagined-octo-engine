@@ -1,0 +1,19 @@
+name: leetcode-daily
+on:
+  schedule:
+    - cron: '30 1 * * *'   # 7:00 AM IST, after LeetCode's 5:30 AM IST reset
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 daily.py
+      - run: |
+          git config user.name "branhay"
+          git config user.email "branhay2008@gmail.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "daily: $(date -u +%F)"
+          git push
