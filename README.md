@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/4**
+Daily problem log in Python. Solved: **2/5**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-16 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | TODO | [code](solutions/2026-12-16-3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
 | 2026-12-15 | [1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | TODO | [code](solutions/2026-12-15-1992-find-all-groups-of-farmland.py) |
 | 2026-12-14 | [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | TODO | [code](solutions/2026-12-14-2088-count-fertile-pyramids-in-a-land.py) |
 | 2026-12-13 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | Solved | [code](solutions/2026-12-13-1844-replace-all-digits-with-characters.py) |
