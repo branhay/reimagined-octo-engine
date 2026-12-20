@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/8**
+Daily problem log in Python. Solved: **2/9**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-20 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | TODO | [code](solutions/2026-12-20-2104-sum-of-subarray-ranges.py) |
 | 2026-12-19 | [1961. Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | TODO | [code](solutions/2026-12-19-1961-check-if-string-is-a-prefix-of-array.py) |
 | 2026-12-18 | [3500. Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | TODO | [code](solutions/2026-12-18-3500-minimum-cost-to-divide-array-into-subarrays.py) |
 | 2026-12-17 | [3872. Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | TODO | [code](solutions/2026-12-17-3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
