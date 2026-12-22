@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/10**
+Daily problem log in Python. Solved: **2/11**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | TODO | [code](solutions/2026-12-22-3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
 | 2026-12-21 | [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | TODO | [code](solutions/2026-12-21-2060-check-if-an-original-string-exists-given-two-encoded-strings.py) |
 | 2026-12-20 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | TODO | [code](solutions/2026-12-20-2104-sum-of-subarray-ranges.py) |
 | 2026-12-19 | [1961. Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | TODO | [code](solutions/2026-12-19-1961-check-if-string-is-a-prefix-of-array.py) |
