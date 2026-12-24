@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/12**
+Daily problem log in Python. Solved: **2/13**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-24 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | TODO | [code](solutions/2026-12-24-319-bulb-switcher.py) |
 | 2026-12-23 | [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | TODO | [code](solutions/2026-12-23-2262-total-appeal-of-a-string.py) |
 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | TODO | [code](solutions/2026-12-22-3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
 | 2026-12-21 | [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | TODO | [code](solutions/2026-12-21-2060-check-if-an-original-string-exists-given-two-encoded-strings.py) |
