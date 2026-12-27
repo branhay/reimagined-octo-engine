@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/15**
+Daily problem log in Python. Solved: **2/16**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-27 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | TODO | [code](solutions/2026-12-27-3894-traffic-signal-color.py) |
 | 2026-12-26 | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | TODO | [code](solutions/2026-12-26-3842-toggle-light-bulbs.py) |
 | 2026-12-25 | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | TODO | [code](solutions/2026-12-25-672-bulb-switcher-ii.py) |
 | 2026-12-24 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | TODO | [code](solutions/2026-12-24-319-bulb-switcher.py) |
