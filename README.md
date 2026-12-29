@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/17**
+Daily problem log in Python. Solved: **2/18**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | TODO | [code](solutions/2026-12-29-3530-maximum-profit-from-valid-topological-order-in-dag.py) |
 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | TODO | [code](solutions/2026-12-28-3964-minimum-lights-to-illuminate-a-road.py) |
 | 2026-12-27 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | TODO | [code](solutions/2026-12-27-3894-traffic-signal-color.py) |
 | 2026-12-26 | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | TODO | [code](solutions/2026-12-26-3842-toggle-light-bulbs.py) |
