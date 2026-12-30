@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/18**
+Daily problem log in Python. Solved: **2/19**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2026-12-30 | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | TODO | [code](solutions/2026-12-30-2053-kth-distinct-string-in-an-array.py) |
 | 2026-12-29 | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | TODO | [code](solutions/2026-12-29-3530-maximum-profit-from-valid-topological-order-in-dag.py) |
 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | TODO | [code](solutions/2026-12-28-3964-minimum-lights-to-illuminate-a-road.py) |
 | 2026-12-27 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | TODO | [code](solutions/2026-12-27-3894-traffic-signal-color.py) |
