@@ -1,9 +1,10 @@
 # LeetCode Daily
 
-Daily problem log in Python. Solved: **2/21**
+Daily problem log in Python. Solved: **2/22**
 
 | Date | Problem | Difficulty | Status | Code |
 |---|---|---|---|---|
+| 2027-01-02 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | TODO | [code](solutions/2027-01-02-1796-second-largest-digit-in-a-string.py) |
 | 2027-01-01 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | TODO | [code](solutions/2027-01-01-278-first-bad-version.py) |
 | 2026-12-31 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | TODO | [code](solutions/2026-12-31-1791-find-center-of-star-graph.py) |
 | 2026-12-30 | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | TODO | [code](solutions/2026-12-30-2053-kth-distinct-string-in-an-array.py) |
